@@ -1,8 +1,11 @@
-[🇺🇸 English](README.md) | [🇹🇷 Türkçe](README_TR.md)
+> [!NOTE]
+> **Arşivlenmiş proje.** Aktif geliştirme sona ermiştir. Depo tarihsel kayıt olarak saklanmaktadır; güncel sürümlerle uyumluluk doğrulanmamıştır. Şu anda yeni güncelleme veya destek planlanmamaktadır.
+
+[🇺🇸 English](readme.md) | [🇹🇷 Türkçe](README_TR.md)
 
 # Pardus Android - Otomatik Kurulum Rehberi 🚀
 
-Bu rehber, Android cihazınızda Termux kullanarak Pardus Linux'u en hızlı ve hatasız şekilde nasıl kuracağınızı anlatır. Hazırlanan script; gerekli tüm paketleri kurar, kullanıcı hesabınızı oluşturur ve masaüstü ortamını (XFCE, GNOME veya KDE) sizin için hazır hale getirir.
+Bu rehber, Android cihazlarda Termux kullanarak Pardus Linux kurmak için hazırlanmış eski betikleri açıklar. Hazırlanan script; gerekli tüm paketleri kurar, kullanıcı hesabınızı oluşturur ve masaüstü ortamını (XFCE, GNOME veya KDE) sizin için hazır hale getirir.
 
 ## 🛠️ Ön Gereksinimler
 
@@ -40,4 +43,4 @@ Kurulum tamamlandıktan sonra, seçtiğiniz masaüstü ortamına göre ana dizin
 
 ```bash
 ./startxfce_pardus.sh
-
+```
